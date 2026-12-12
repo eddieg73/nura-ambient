@@ -140,6 +140,15 @@ logged.
 Verified live: write tools blocked, `search_patients` returns candidates, and the
 reduced field set holds.
 
+## Local translation experiment
+
+The optional transcript-to-text adapter is configured for a seven-language
+evaluation with English as the source or target and a pinned local CPU model.
+Real inference and quality remain unverified in this environment. It is
+disabled by default and not connected to any HTTP route, audio capture,
+memory, or chart. See [Local translation](docs/LOCAL-TRANSLATION.md) for the
+model lock, synthetic test instructions and release gates.
+
 ## Roadmap
 
 1. **Whisper** - `faster-whisper`, local, CPU-capable. Slots into `/v1/stt/transcribe`.
